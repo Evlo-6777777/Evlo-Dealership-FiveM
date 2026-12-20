@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Deluxe Motorsport</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="shell">
+      <header class="topbar">
+        <div id="shop-name" class="shop-name">Premium Deluxe Motorsport</div>
+        <div class="topbar-right">
+          <div class="balance-wrap">
+            <span class="bal-label">Your Balance</span>
+            <span id="balance" class="bal-val">$0</span>
+          </div>
+          <button id="btn-close" class="close-btn" aria-label="Close">✕</button>
+        </div>
+      </header>
+
+      <div class="body">
+        <!-- Categories -->
+        <aside class="cats">
+          <div id="cat-list" class="cat-list"></div>
+          <div id="veh-count" class="cat-foot">0 Vehicles</div>
+        </aside>
+
+        <!-- Vehicle list -->
+        <aside class="list-col">
+          <input id="search" type="text" class="search" placeholder="Search vehicle..." />
+          <div id="veh-list" class="veh-list"></div>
+        </aside>
+
+        <!-- Transparent center viewport for live 3D camera -->
+        <main class="stage"></main>
+
+        <!-- Details -->
+        <aside class="details">
+          <div class="d-head">
+            <span id="d-brand" class="d-brand">BRAND</span>
+            <h1 id="d-name" class="d-name">Vehicle</h1>
+            <div id="d-price" class="d-price">$0</div>
+            <p id="d-desc" class="d-desc"></p>
+          </div>
+
+          <div class="stats">
+            <div class="stat-row">
+              <span>Top Speed</span>
+              <div class="bar"><div id="st-speed" class="fill"></div></div>
+            </div>
+            <div class="stat-row">
+              <span>Acceleration</span>
+              <div class="bar"><div id="st-accel" class="fill"></div></div>
+            </div>
+            <div class="stat-row">
+              <span>Braking</span>
+              <div class="bar"><div id="st-brake" class="fill"></div></div>
+            </div>
+            <div class="stat-row">
+              <span>Handling</span>
+              <div class="bar"><div id="st-hand" class="fill"></div></div>
+            </div>
+          </div>
+
+          <div class="colors-wrap">
+            <span class="c-label">Vehicle Colors</span>
+            <div id="colors" class="colors"></div>
+          </div>
+
+          <div id="toast" class="toast hidden"></div>
+
+          <div class="actions">
+            <button id="btn-test" class="btn ghost">Test Drive</button>
+            <button id="btn-buy" class="btn gold">Purchase</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
